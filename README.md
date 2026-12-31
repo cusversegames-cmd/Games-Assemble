@@ -1,2 +1,6 @@
-# Games-Assemble
-An Board Games 
+# Games Assemble website
+
+GitHub Pages user site: the repository must be named USERNAME.github.io, with these files at its top level.
+
+Privacy policy: https://USERNAME.github.io/privacy.html
+app-ads.txt: https://USERNAME.github.io/app-ads.txt
